@@ -81,7 +81,7 @@
   @keyframes ping { to { transform: scale(3); opacity: 0; } }
 
   /* Now tiles */
-  .now { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin: 18px 0 8px; }
+  .now { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin: 18px auto 8px; }
   .tile { position: relative; background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 22px 24px 20px; overflow: hidden; }
   .tile::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 4px; background: var(--c); animation: bar 2.7s ease-in-out infinite; }
   .tile:nth-child(2)::before { animation-delay: .9s; } .tile:nth-child(3)::before { animation-delay: 1.8s; }
