@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Viraj Jadhao · Resume</title>
+<meta name="robots" content="noindex">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 10mm 12mm 9mm; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 400 9.1pt/1.28 "Inter", "Segoe UI", Arial, sans-serif; color: #18181b; }
+  @media screen { body { max-width: 210mm; margin: 24px auto; padding: 13mm 14mm; background: #fff; box-shadow: 0 0 0 1px #e4e4e7; } html { background: #f4f4f5; } }
+  a { color: inherit; text-decoration: none; }
+  h1 { font-size: 20pt; font-weight: 600; letter-spacing: -0.01em; margin: 0 0 2pt; }
+  .contact { color: #52525b; font-size: 9pt; } .contact span { white-space: nowrap; }
+  .contact span + span::before { content: "·"; margin: 0 4pt; color: #a1a1aa; }
+  .summary { margin: 7pt 0 0; color: #27272a; }
+  h2 { font-size: 8.4pt; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #1d4ed8; margin: 7pt 0 3pt; padding-bottom: 2pt; border-bottom: 0.75pt solid #d4d4d8; }
+  .item { margin-bottom: 4.5pt; break-inside: avoid; }
+  .row { display: flex; justify-content: space-between; gap: 10pt; align-items: baseline; }
+  .title { font-weight: 600; }
+  .title .sub { font-weight: 400; color: #52525b; }
+  .date { color: #52525b; white-space: nowrap; font-size: 9pt; }
+  ul { margin: 2pt 0 0; padding-left: 12pt; }
+  li { margin-bottom: 1pt; }
+  li::marker { color: #a1a1aa; }
+  .stack { color: #52525b; font-size: 8.8pt; margin-top: 1pt; }
+  .skills { display: grid; grid-template-columns: 34mm 1fr; gap: 1.5pt 8pt; }
+  .skills b { font-weight: 600; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Viraj Jadhao</h1>
+  <div class="contact">
+    <span>Pune, India</span>
+    <!--PHONE-->
+    <span><a href="mailto:viraj.jadhao28@gmail.com">viraj.jadhao28@gmail.com</a></span>
+    <span><a href="https://viraj281105.github.io">viraj281105.github.io</a></span>
+    <span><a href="https://github.com/Viraj281105">github.com/Viraj281105</a></span>
+    <span><a href="https://www.linkedin.com/in/viraj-jadhao-0771b830b/">LinkedIn</a></span>
+  </div>
+  <p class="summary">Final-year Computer Engineering student (graduating May 2027), R&amp;D intern at SAS. I build full-stack AI systems in Python, Java, TypeScript and Rust where every output carries its evidence.</p>
+</header>
+
+<h2>Education</h2>
+<div class="item">
+  <div class="row"><span class="title">B.E. Computer Engineering <span class="sub">· PES Modern College of Engineering, Pune (SPPU)</span></span><span class="date">2023 – May 2027</span></div>
+  <div class="stack">CGPA 9.136 / 10</div>
+</div>
+
+<h2>Experience</h2>
+
+<div class="item">
+  <div class="row"><span class="title">Research &amp; Development Intern <span class="sub">· SAS</span></span><span class="date">2026</span></div>
+  <ul>
+    <li>Research-oriented internship; most work is confidential. Evaluation project: <b>UrbanFlow</b>, a traffic-simulation and decision-support platform comparing fixed-time signals, adaptive control, multi-lane roundabouts and RL policies on identical random seeds (common random numbers).</li>
+    <li>Owned the simulation engine and backend: IDM car-following and MOBIL lane-changing at 0.1 s steps, 5 vehicle classes, networks of up to 12 junctions with vehicle hand-off, OSM / SUMO / GTFS import and calibration against observed counts (GEH, RMSE, MAPE); bootstrap paired confidence intervals and 3,100+ backend tests.</li>
+  </ul>
+  <div class="stack">Python, FastAPI, Go, React, Docker, Kubernetes (Helm), Terraform, AWS</div>
+</div>
+
+<div class="item">
+  <div class="row"><span class="title">Generative AI Intern <span class="sub">· Prodigy InfoTech, remote</span></span><span class="date">Jan 2026 – Feb 2026</span></div>
+  <div class="stack">GPT-2 fine-tuning, Pix2Pix conditional GAN, neural style transfer, Stable Diffusion</div>
+</div>
+
+<h2>Projects</h2>
+
+<div class="item">
+  <div class="row"><span class="title">ArogyaRakshak <span class="sub">· final-year project, team lead</span></span><span class="date"><a href="https://github.com/Viraj281105/Arogyarakshak">github.com/Viraj281105/Arogyarakshak</a></span></div>
+  <ul>
+    <li>Decision support for Indian patients: audits hospital bills against CGHS rates, medicine prices against NPPA ceilings (per unit), insurance denials against the IRDAI Master Circular, pre-authorisation paperwork and PM-JAY / MJPJAY eligibility.</li>
+    <li>Provenance on every value (machine-derived / human-reviewed / human-authored); unclear OCR goes to two blind human readers, clinical questions to a named doctor quoted verbatim. Documents never stored; append-only audit trail; 1,000+ backend tests; web and mobile in English, Hindi, Marathi.</li>
+  </ul>
+  <div class="stack">Python, FastAPI, PostgreSQL, Next.js, Expo, EasyOCR, Groq LLMs, Docker</div>
+</div>
+
+<div class="item">
+  <div class="row"><span class="title">Sentinel <span class="sub">· Windows disk-space manager for developer machines</span></span><span class="date"><a href="https://github.com/Viraj281105/Sentinel">github.com/Viraj281105/Sentinel</a></span></div>
+  <ul>
+    <li>Rust desktop app that classifies disk usage (dependencies, package caches, Docker / WSL disks, toolchains) and tracks growth over time; unexplained data stays "Not classified".</li>
+    <li>Confirmed cleanup moves items to a 14-day restorable quarantine; protected paths (Git repos, credentials, <code>.env</code>) are never touched; no admin rights, telemetry or network; data-only plugins; written threat model.</li>
+  </ul>
+  <div class="stack">Rust, Tauri, TypeScript, React, SQLite</div>
+</div>
+
+<div class="item">
+  <div class="row"><span class="title">LexGuard <span class="sub">· AI contract risk review</span></span><span class="date"><a href="https://github.com/Viraj281105/LexGuard">github.com/Viraj281105/LexGuard</a></span></div>
+  <ul>
+    <li>One Python engine exposed as CLI, FastAPI service, MCP server and agent skill, with a React client; flags one-sided clauses for the signer with verbatim quotes and redlines.</li>
+    <li>Unverifiable quotes dropped; risk set by a fixed rubric, not the model; prompt injection flagged. 93.9% recall, 95.0% precision, 100% quote verification on a 15-contract benchmark.</li>
+  </ul>
+  <div class="stack">Python, FastAPI, MCP, Groq LLMs, React</div>
+</div>
+
+<div class="item">
+  <div class="row"><span class="title">FinGuard AI <span class="sub">· personal finance platform, in progress</span></span><span class="date"><a href="https://github.com/Viraj281105/Finguard-AI">github.com/Viraj281105/Finguard-AI</a></span></div>
+  <ul>
+    <li>Spring Boot (Java 21) modular monolith with exact-decimal money handling plus a stateless Python categorisation service that can abstain; async, atomic, de-duplicated statement import for 5 Indian banks.</li>
+    <li>JWT with rotating refresh tokens and reuse detection; budgets, goals, cash-flow forecasts and what-if scenarios with per-user backtests; 665 automated tests.</li>
+  </ul>
+  <div class="stack">Java, Spring Boot, PostgreSQL, React, TypeScript, FastAPI, Docker</div>
+</div>
+
+<h2>Skills</h2>
+<div class="skills">
+  <b>Languages</b><span>Python, Java, TypeScript, Rust, SQL, C++</span>
+  <b>Backend &amp; data</b><span>FastAPI, Spring Boot, PostgreSQL, Redis, SQLite, REST / SSE, JWT, OIDC</span>
+  <b>AI &amp; ML</b><span>PyTorch, Hugging Face, LangGraph, RAG, FAISS, pgvector, MCP, DoWhy, evaluation</span>
+  <b>Frontend &amp; infra</b><span>React, Next.js, Tauri, Tailwind CSS · Docker, Kubernetes, Terraform, GitHub Actions, AWS</span>
+</div>
+
+<h2>Leadership</h2>
+<ul style="padding-left:0;list-style:none">
+  <li><b>Hackathon Director:</b> sole organiser of a college-wide hackathon (160 teams, 500+ participants). <b>Vice Chair, ACM Student Chapter:</b> ran 6+ technical workshops.</li>
+  <li><b>Sponsorship Lead, MPulse tech fest:</b> closed 30+ sponsors (₹1 lakh+). <b>AI &amp; CV Lead, Team Vulcans:</b> vision pipeline for ABU Robocon 2026.</li>
+</ul>
+
+</body>
+</html>
